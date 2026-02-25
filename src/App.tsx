@@ -326,7 +326,7 @@ const App: React.FC = () => {
                         initial={{ opacity: 0, x: 100, scale: 0.8 }}
                         animate={{ opacity: 1, x: 0, scale: 1 }}
                         exit={{ opacity: 0, x: 100, scale: 0.8 }}
-                        className="fixed top-20 right-2 sm:right-8 z-[2000] p-4 sm:p-6 glass-card rounded-2xl border-primary/40 bg-black/60 backdrop-blur-2xl flex items-center gap-4 sm:gap-6 shadow-[0_0_30px_rgba(16,185,129,0.2)] max-w-[calc(100vw-16px)] sm:max-w-none"
+                        className="fixed top-20 right-2 sm:right-8 z-[2000] p-4 sm:p-6 glass-card rounded-2xl border-primary/40 bg-black/60 backdrop-blur-2xl flex items-center gap-4 sm:gap-6 shadow-[0_0_30px_rgba(16,185,129,0.2)] max-w-[calc(100vw-32px)] sm:max-w-none"
                     >
                         <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-2xl">
                             {showAchievement.icon}
@@ -546,7 +546,7 @@ const App: React.FC = () => {
                                 <div className={`relative z-10 transition-all duration-200 ${activeNavIndex === index ? 'text-primary scale-110' : 'text-white/30'}`}>
                                     {React.cloneElement(item.icon as React.ReactElement, { size: 19 })}
                                 </div>
-                                <span className={`relative z-10 text-[5px] font-pixel tracking-widest transition-all duration-200 ${activeNavIndex === index ? 'text-primary opacity-100' : 'text-white/20 opacity-60'}`}>
+                                <span className={`relative z-10 text-[8px] font-pixel tracking-widest transition-all duration-200 ${activeNavIndex === index ? 'text-primary opacity-100' : 'text-white/20 opacity-60'}`}>
                                     {item.label}
                                 </span>
                             </motion.button>
@@ -560,7 +560,7 @@ const App: React.FC = () => {
                             <div className="relative z-10">
                                 {theme === 'dark' ? <Sun size={19} /> : <Moon size={19} />}
                             </div>
-                            <span className="text-[5px] font-pixel tracking-widest text-white/20">THEME</span>
+                            <span className="text-[8px] font-pixel tracking-widest text-white/20">THEME</span>
                         </motion.button>
                     </div>
                 </div>
@@ -573,12 +573,12 @@ const App: React.FC = () => {
                     className="min-h-screen flex items-center justify-center p-4 md:p-8 relative overflow-hidden"
                 >
                     <div className="container max-w-7xl mx-auto relative z-10 py-20 flex flex-col items-center justify-center text-center">
-                        <div className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center relative z-10 px-4">
+                        <div className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20 items-center relative z-10 px-4">
                             <motion.div
                                 initial={{ opacity: 0, y: 30 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 transition={{ duration: 0.8 }}
-                                className="glass-card rounded-[30px] md:rounded-[40px] bg-[var(--terminal-bg)] backdrop-blur-3xl border-[var(--glass-border)] p-0 overflow-hidden shadow-2xl relative group border-t border-white/10"
+                                className="glass-card rounded-[30px] md:rounded-[40px] bg-[var(--terminal-bg)] backdrop-blur-3xl border-[var(--glass-border)] p-0 overflow-hidden shadow-2xl relative group border-t border-white/10 w-full"
                             >
                                 <div className="bg-black/20 px-4 md:px-6 py-3 md:py-4 flex gap-2 border-b border-white/5 items-center">
                                     <div className="w-2.5 h-2.5 rounded-full bg-red-400/30"></div>
@@ -641,7 +641,7 @@ const App: React.FC = () => {
                                         <span className="text-[8px] font-pixel text-primary animate-pulse">STATUS: ONLINE</span>
                                     </div>
 
-                                    <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-pixel text-white leading-loose drop-shadow-2xl translate-y-[-20px]">
+                                    <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-pixel text-white leading-loose drop-shadow-2xl md:translate-y-[-20px]">
                                         <GlitchText text="FAISY" /> <span className="text-primary"><GlitchText text="PORTFOLIO" /></span><br />
                                         <span className="text-sm md:text-xl block mt-4 font-mono text-white/40 tracking-[0.3em] uppercase">Software Developer</span><br />
                                         <span className="text-[10px] md:text-xs block mt-2 font-pixel text-secondary tracking-widest opacity-60">AI_ASSISTED_V3.0</span>
@@ -729,7 +729,7 @@ const App: React.FC = () => {
                                         ease: "easeInOut"
                                     }}
                                     whileHover={{ borderRadius: "40px" }}
-                                    className="w-64 h-64 md:w-80 md:h-80 glass-card relative flex items-center justify-center group shadow-2xl overflow-visible transition-all duration-700 rounded-[40px]"
+                                    className="w-full max-w-[320px] aspect-square md:w-80 md:h-80 glass-card relative flex items-center justify-center group shadow-2xl overflow-visible transition-all duration-700 rounded-[40px]"
                                 >
                                     {/* Rotating Border Rings - Morphing on hover */}
                                     <motion.div
@@ -806,7 +806,7 @@ const App: React.FC = () => {
                         <motion.h2
                             animate={{ opacity: [0.05, 0.1, 0.05], x: [0, 5, 0] }}
                             transition={{ duration: 4, repeat: Infinity }}
-                            className="text-5xl md:text-8xl text-primary font-pixel opacity-5 absolute -left-4 md:-left-16 -top-8 md:-top-12 select-none pointer-events-none"
+                            className="text-5xl md:text-8xl text-primary font-pixel opacity-5 absolute -left-4 md:-left-16 -top-12 md:-top-12 select-none pointer-events-none"
                         >01</motion.h2>
                         <h2 className="text-xl sm:text-2xl md:text-4xl font-pixel text-[var(--text-color)] tracking-[0.1em] md:tracking-[0.2em] uppercase relative z-10">
                             <span className="text-primary">&gt;</span> About_Me
@@ -818,7 +818,7 @@ const App: React.FC = () => {
                         <div className="lg:col-span-4 flex flex-col gap-8">
                             <PixelContainer title="SYSTEM_SPECS" className="p-8 bg-black/40 overflow-hidden group/specs relative">
                                 {/* Binary Background Animation */}
-                                <div className="absolute inset-0 opacity-[0.03] font-mono text-[8px] leading-tight select-none pointer-events-none overflow-hidden h-full">
+                                <div className="absolute inset-0 opacity-[0.03] font-mono text-[8px] leading-tight select-none pointer-events-none overflow-hidden h-full hidden md:block">
                                     {Array.from({ length: 20 }).map((_, i) => (
                                         <motion.div
                                             key={i}
@@ -894,7 +894,7 @@ const App: React.FC = () => {
 
                         {/* CORE_INTEL (Main Content) */}
                         <div className="lg:col-span-8 flex flex-col gap-8">
-                            <SpotlightCard className="rounded-[40px] p-10 md:p-16 border-white/10 bg-black/40 shadow-3xl relative overflow-hidden group/about min-h-[400px]">
+                            <SpotlightCard className="rounded-[40px] p-6 sm:p-10 md:p-16 border-white/10 bg-black/40 shadow-3xl relative overflow-hidden group/about min-h-[300px] md:min-h-[400px]">
                                 {/* Decorative elements */}
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-[80px] group-hover/about:bg-primary/20 transition-colors"></div>
                                 <div className="absolute bottom-0 left-0 w-32 h-32 bg-secondary/5 rounded-full blur-[80px] group-hover/about:bg-secondary/20 transition-colors"></div>
@@ -1077,7 +1077,7 @@ const App: React.FC = () => {
                         <motion.h2
                             animate={{ opacity: [0.05, 0.1, 0.05], x: [0, -5, 0] }}
                             transition={{ duration: 4, repeat: Infinity }}
-                            className="text-5xl md:text-8xl text-primary font-pixel opacity-5 absolute -left-4 md:-left-16 -top-8 md:-top-12 select-none pointer-events-none"
+                            className="text-5xl md:text-8xl text-primary font-pixel opacity-5 absolute -left-4 md:-left-16 -top-12 md:-top-12 select-none pointer-events-none"
                         >02</motion.h2>
                         <h2 className="text-xl sm:text-2xl md:text-4xl font-pixel text-[var(--text-color)] tracking-[0.1em] md:tracking-[0.2em] uppercase relative z-10">
                             <span className="text-primary">&gt;</span> System_Journey_Log
@@ -1129,7 +1129,7 @@ const App: React.FC = () => {
                                         whileHover={{ y: -8, boxShadow: '0 30px 60px rgba(16,185,129,0.15)' }}
                                         viewport={{ once: true }}
                                         transition={{ duration: 0.7, delay: index * 0.15, type: 'spring', stiffness: 120 }}
-                                        className={`w-full md:w-[45%] glass-card p-10 rounded-[40px] border-white/5 hover:border-primary/40 transition-colors duration-700 relative group overflow-hidden cursor-default`}
+                                        className={`w-full md:w-[45%] glass-card p-6 sm:p-10 rounded-[40px] border-white/5 hover:border-primary/40 transition-colors duration-700 relative group overflow-hidden cursor-default`}
                                     >
                                         {/* Shine sweep on hover */}
                                         <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none overflow-hidden rounded-[40px]">
@@ -1337,7 +1337,7 @@ const App: React.FC = () => {
                         <motion.h2
                             animate={{ opacity: [0.05, 0.1, 0.05], x: [0, 5, 0] }}
                             transition={{ duration: 4, repeat: Infinity }}
-                            className="text-5xl md:text-8xl text-primary font-pixel opacity-5 absolute -left-4 md:-left-16 -top-8 md:-top-12 select-none pointer-events-none"
+                            className="text-5xl md:text-8xl text-primary font-pixel opacity-5 absolute -left-4 md:-left-16 -top-12 md:-top-12 select-none pointer-events-none"
                         >03</motion.h2>
                         <h2 className="text-xl sm:text-2xl md:text-4xl font-pixel text-[var(--text-color)] tracking-[0.1em] md:tracking-[0.2em] uppercase relative z-10">
                             <span className="text-primary">&gt;</span> Knowledge_Transfer
@@ -1506,7 +1506,7 @@ const App: React.FC = () => {
                                             </div>
                                         </div>
 
-                                        <div className="p-10 space-y-10">
+                                        <div className="p-6 sm:p-10 space-y-8 md:space-y-10">
                                             <div className="space-y-4">
                                                 <h3 className="font-pixel text-lg text-white group-hover/prj:text-primary transition-colors tracking-[0.2em] uppercase">{project.title}</h3>
                                                 <p className="font-mono text-[13px] text-white/30 leading-relaxed group-hover/prj:text-white/40 transition-colors">{project.desc}</p>
@@ -1564,7 +1564,7 @@ const App: React.FC = () => {
                                 transition={{ delay: i * 0.12, duration: 0.7, type: 'spring', stiffness: 120 }}
                                 whileHover={{ y: -12, scale: 1.02, boxShadow: svc.color === 'primary' ? '0 30px 60px rgba(16,185,129,0.18)' : '0 30px 60px rgba(139,92,246,0.18)' }}
                                 whileTap={{ scale: 0.98 }}
-                                className="glass-card p-10 rounded-[40px] border border-white/5 transition-colors duration-500 group cursor-default flex flex-col gap-8 relative overflow-hidden"
+                                className="glass-card p-6 sm:p-10 rounded-[40px] border border-white/5 transition-colors duration-500 group cursor-default flex flex-col gap-8 relative overflow-hidden"
                             >
                                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"
                                     style={{ background: svc.color === 'primary' ? 'radial-gradient(circle at 50% 0%, rgba(16,185,129,0.1) 0%, transparent 70%)' : 'radial-gradient(circle at 50% 0%, rgba(139,92,246,0.1) 0%, transparent 70%)' }}
@@ -1757,7 +1757,7 @@ const App: React.FC = () => {
                                 <label className="block text-[8px] mb-4 font-pixel text-[var(--text-muted)] tracking-widest uppercase">data_packet</label>
                                 <textarea required name="message" placeholder="TRANSMIT_PAYLOAD" className="w-full bg-black border-4 border-[var(--text-color)] p-6 text-[var(--text-color)] font-mono text-sm outline-none focus:border-primary transition-all min-h-[160px] placeholder:text-[var(--text-muted)]/20 resize-none"></textarea>
                             </div>
-                            <button type="submit" className="retro-btn w-full py-6 md:py-8 text-xs md:text-sm">
+                            <button type="submit" className="retro-btn w-full py-5 md:py-8 text-xs md:text-sm">
                                 [ EXECUTE_TRANSMISSION ]
                             </button>
                         </form>
@@ -1784,7 +1784,7 @@ const App: React.FC = () => {
 
                     <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 relative z-10">
                         {/* Footer top */}
-                        <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 md:gap-12 mb-10 md:mb-20">
+                        <div className="flex flex-col md:flex-row justify-between items-center md:items-center gap-8 md:gap-12 mb-10 md:mb-20">
                             <motion.div
                                 initial={{ opacity: 0, x: -20 }}
                                 whileInView={{ opacity: 1, x: 0 }}

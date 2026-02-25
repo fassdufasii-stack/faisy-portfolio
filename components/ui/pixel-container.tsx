@@ -16,7 +16,7 @@ export const PixelContainer: React.FC<PixelContainerProps> = ({
     const borderClass = variant === 'primary' ? 'border-primary/30 shadow-[0_0_20px_rgba(16,185,129,0.1)]' : 'border-white/5 shadow-2xl';
 
     return (
-        <div className={`relative p-8 bg-black/40 backdrop-blur-xl border rounded-[30px] group/pc transition-all duration-700 hover:border-primary/40 ${borderClass} ${className}`}>
+        <div className={`relative p-4 sm:p-6 md:p-8 bg-black/40 backdrop-blur-xl border rounded-[30px] group/pc transition-all duration-700 hover:border-primary/40 ${borderClass} ${className}`}>
             {/* Technical Corner Brackets */}
             <div className="absolute top-6 left-6 w-6 h-6 border-t border-l border-white/10 group-hover/pc:border-primary/30 transition-colors"></div>
             <div className="absolute top-6 right-6 w-6 h-6 border-t border-r border-white/10 group-hover/pc:border-primary/30 transition-colors"></div>
